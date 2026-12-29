@@ -2,7 +2,9 @@
 
 I lead the medical insurance claims audit team at Digital Business Systems (DBS Mena), which runs the Al-Dawaa service centre in Egypt. I work on NPHIES claims from Cairo: adjudication, denials, provider billing behaviour, and the quality of the data underneath all of it. I came into this from pharmacy, and most of my working day is spent deciding whether a claim, a provider or an extract can be trusted.
 
-The projects below are how I answer that question in code, on public data, so anyone can check the working.
+The projects below are how I answer that question in code: public data where the question can be asked in the open, generated data where the real extract cannot be published, so anyone can check the working.
+
+**[claims-rejection-report](https://github.com/john-ehab/claims-rejection-report)** — The weekly rejection report my team works from, rebuilt on fully synthetic data and served as a static page: **[open the live dashboard](https://john-ehab.github.io/claims-rejection-report/)** and it runs in the browser, nothing to install. Six cards across the top, payer and rejection-reason breakdowns, a treemap of rejected value by item, and the two things an auditor asks first: how fast each payer responds, and how much of the rejected value is still inside the resubmission window.
 
 **[claims-audit-analytics](https://github.com/john-ehab/claims-audit-analytics)** — Of every dollar Medicare is billed, how much is allowed, how much is paid, and where should an audit team look first? SQL carries the analysis, Python drives the pipeline, Excel holds a review pack with a decision column, and the Power BI page is specified rather than shipped.
 
