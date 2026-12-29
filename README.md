@@ -1,6 +1,6 @@
 # John Ehab
 
-I audit medical insurance claims at Al-Dawaa Medical Company, working from Cairo on NPHIES claims: adjudication, denials, provider billing behaviour, and the quality of the data underneath all of it. I came into this from pharmacy, and most of my working day is spent deciding whether a claim, a provider or an extract can be trusted.
+I lead the medical insurance claims audit team at Digital Business Systems (DBS Mena), which runs the Al-Dawaa service centre in Egypt. I work on NPHIES claims from Cairo: adjudication, denials, provider billing behaviour, and the quality of the data underneath all of it. I came into this from pharmacy, and most of my working day is spent deciding whether a claim, a provider or an extract can be trusted.
 
 The projects below are how I answer that question in code, on public data, so anyone can check the working.
 
