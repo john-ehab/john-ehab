@@ -1,3 +1,9 @@
+Team Leader in medical insurance claims audit at Digital Business Systems (DBS Mena).
+
+The work is claims: auditing what providers bill against policy terms and adjudication rules, working out why claims get rejected, and finding where the cost actually leaks.
+
+I do that in SQL, Python and Power BI, mostly turning claim-level extracts into something a manager or a provider can act on.
+
 # John Ehab
 
 I lead the medical insurance claims audit team at Digital Business Systems (DBS Mena), which runs the Al-Dawaa service centre in Egypt. I work on NPHIES claims from Cairo: adjudication, denials, provider billing behaviour, and the quality of the data underneath all of it. I came into this from pharmacy, and most of my working day is spent deciding whether a claim, a provider or an extract can be trusted.
