@@ -8,7 +8,7 @@ The projects below are how I answer that question in code, on public data, so an
 
 **[retail-customer-analytics](https://github.com/john-ehab/retail-customer-analytics)** — Who actually buys from a retailer, and how much of the revenue depends on a handful of customers? Two years of invoices, a concentration curve, and a segmentation a commercial team would recognise.
 
-**[medicare-drug-spend](https://github.com/john-ehab/medicare-drug-spend)** — Where medicine spending concentrates, by drug and by state, and how much of the bill is price rather than volume. Two thirds of Part D money sits in a few hundred drugs, and the same names keep appearing in both the highest-price and highest-volume corners.
+**[medicare-drug-spend](https://github.com/john-ehab/medicare-drug-spend)** — Where medicine spending concentrates, by drug and by state, and how much of the bill is price rather than volume. Thirty six drugs out of 3,607 carry 45% of the $276bn, and most of that money sits in the corner where high price meets high volume.
 
 ## Elsewhere
 
